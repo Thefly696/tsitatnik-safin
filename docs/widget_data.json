@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6000",
-  "updated_at": "2026-12-01T06:31:07Z",
+  "last_checked_post_id": "6001",
+  "updated_at": "2026-12-02T07:36:35Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6001",
+      "published_at": "2026-12-02T05:56:52+00:00",
+      "source_url": "https://t.me/safin4/6001",
+      "generated_at": "2026-12-02T07:36:35Z",
+      "summary": "Когда мы пытаемся силой успокоить тревогу, мозг принимает этот спор за сигнал опасности. Переключение внимания на ощущения в теле возвращает нас в реальность и снижает напряжение.",
+      "tags": [
+        "Тревога",
+        "Осознанность"
+      ],
+      "generated_by": "gemini-3.5-flash-lite"
+    },
     {
       "post_id": "6000",
       "published_at": "2026-12-01T05:51:07+00:00",
@@ -364,16 +376,6 @@
       "tags": [
         "Зависимость",
         "Эмоции"
-      ]
-    },
-    {
-      "post_id": "5936",
-      "published_at": "2026-11-02T05:36:48+00:00",
-      "source_url": "https://t.me/safin4/5936",
-      "summary": "Вина за чужую боль создаёт иллюзию контроля и защищает от бессилия. Зрелая близость — быть рядом, не спасая, и признавать за другим право на собственный путь.",
-      "tags": [
-        "Границы",
-        "Отношения"
       ]
     }
   ]
