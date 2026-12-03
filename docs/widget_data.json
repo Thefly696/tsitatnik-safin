@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6001",
-  "updated_at": "2026-12-02T07:36:35Z",
+  "last_checked_post_id": "6002",
+  "updated_at": "2026-12-03T06:31:51Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6002",
+      "published_at": "2026-12-03T04:46:49+00:00",
+      "source_url": "https://t.me/safin4/6002",
+      "generated_at": "2026-12-03T06:31:51Z",
+      "summary": "Когда партнер нападает в аффекте, за его криком скрывается невыносимая боль, но понимание этого не обязывает терпеть унижения. Сначала берегите себя, а затем отношения.",
+      "tags": [
+        "Отношения",
+        "Эмоции"
+      ],
+      "generated_by": "gemini-3.5-flash-lite"
+    },
     {
       "post_id": "6001",
       "published_at": "2026-12-02T05:56:52+00:00",
@@ -366,16 +378,6 @@
       "tags": [
         "Эмоции",
         "Осознанность"
-      ]
-    },
-    {
-      "post_id": "5939",
-      "published_at": "2026-11-03T04:55:13+00:00",
-      "source_url": "https://t.me/safin4/5939",
-      "summary": "Вечерний алкоголь обещает ложное спасение от истощения, но лишь берет энергию в кредит. Важнее не отключать сознание, а разобраться с накопившимися подавленными чувствами.",
-      "tags": [
-        "Зависимость",
-        "Эмоции"
       ]
     }
   ]
