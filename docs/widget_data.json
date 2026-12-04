@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6002",
-  "updated_at": "2026-12-03T06:31:51Z",
+  "last_checked_post_id": "6003",
+  "updated_at": "2026-12-04T06:12:10Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6003",
+      "published_at": "2026-12-04T04:17:31+00:00",
+      "source_url": "https://t.me/safin4/6003",
+      "generated_at": "2026-12-04T06:12:10Z",
+      "summary": "Когда помощь партнёра деньгами зависит от послушания, забота превращается в контроль. Открытые правила и свои личные средства дают свободу оставаться в союзе по выбору, а не из страха.",
+      "tags": [
+        "Отношения",
+        "Границы"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6002",
       "published_at": "2026-12-03T04:46:49+00:00",
