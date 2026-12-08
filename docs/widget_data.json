@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6007",
-  "updated_at": "2026-12-07T08:54:52Z",
+  "last_checked_post_id": "6008",
+  "updated_at": "2026-12-08T06:11:00Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6008",
+      "published_at": "2026-12-08T05:19:44+00:00",
+      "source_url": "https://t.me/safin4/6008",
+      "generated_at": "2026-12-08T06:11:00Z",
+      "summary": "За привычкой быть безотказным стоит иллюзия, будто вы отвечаете за чужие чувства. Спокойно выдерживая чужую обиду при отказе, можно вернуть себе свободу и помогать искренне.",
+      "tags": [
+        "Границы",
+        "Ответственность"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6006",
       "published_at": "2026-12-07T06:55:25+00:00",
@@ -376,16 +388,6 @@
       "tags": [
         "Осознанность",
         "Выбор"
-      ]
-    },
-    {
-      "post_id": "5948",
-      "published_at": "2026-11-08T04:28:26+00:00",
-      "source_url": "https://t.me/safin4/5948",
-      "summary": "Угождение другим маскирует страх перед чужим недовольством. Учась делать паузу перед ответом, мы обретаем право выбирать себя.",
-      "tags": [
-        "Границы",
-        "Тревога"
       ]
     }
   ]
