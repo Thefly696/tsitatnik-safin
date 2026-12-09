@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6010",
-  "updated_at": "2026-12-08T17:19:25Z",
+  "last_checked_post_id": "6011",
+  "updated_at": "2026-12-09T07:58:48Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6011",
+      "published_at": "2026-12-09T07:41:59+00:00",
+      "source_url": "https://t.me/safin4/6011",
+      "generated_at": "2026-12-09T07:58:48Z",
+      "summary": "Покупка статуса или внимания лишь на время заглушает внутреннюю пустоту. Перед импульсивной тратой спросите себя, какую эмоцию вы ищете, и вложите силы в реальную заботу о себе.",
+      "tags": [
+        "Самооценка",
+        "Осознанность"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6008",
       "published_at": "2026-12-08T05:19:44+00:00",
@@ -378,16 +390,6 @@
       "tags": [
         "Самооценка",
         "Осознанность"
-      ]
-    },
-    {
-      "post_id": "5962",
-      "published_at": "2026-11-09T06:32:09+00:00",
-      "source_url": "https://t.me/safin4/5962",
-      "summary": "Из страха показаться смешными мы часто отвергаем свои самые живые идеи. Позволив неловкому замыслу отстояться в черновике, мы сохраняем его ценность.",
-      "tags": [
-        "Осознанность",
-        "Выбор"
       ]
     }
   ]
