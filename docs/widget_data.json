@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6012",
-  "updated_at": "2026-12-09T15:51:35Z",
+  "last_checked_post_id": "6013",
+  "updated_at": "2026-12-10T06:58:00Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6013",
+      "published_at": "2026-12-10T05:12:01+00:00",
+      "source_url": "https://t.me/safin4/6013",
+      "generated_at": "2026-12-10T06:58:00Z",
+      "summary": "Созависимая помощь держится на иллюзии, что чужую жизнь можно исправить за другого. Отходя в сторону от последствий чужих поступков, вы даёте близкому шанс повзрослеть.",
+      "tags": [
+        "Зависимость",
+        "Границы"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6011",
       "published_at": "2026-12-09T07:41:59+00:00",
@@ -380,16 +392,6 @@
       "tags": [
         "Отношения",
         "Эмоции"
-      ]
-    },
-    {
-      "post_id": "5963",
-      "published_at": "2026-11-10T05:00:36+00:00",
-      "source_url": "https://t.me/safin4/5963",
-      "summary": "Погоня за модными стандартами подменяет наши истинные желания надеждой на принятие. Настоящая свобода выбора опирается на право быть собой.",
-      "tags": [
-        "Самооценка",
-        "Осознанность"
       ]
     }
   ]
