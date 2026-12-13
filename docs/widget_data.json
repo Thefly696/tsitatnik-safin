@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6018",
-  "updated_at": "2026-12-12T11:17:19Z",
+  "last_checked_post_id": "6019",
+  "updated_at": "2026-12-13T08:13:55Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6019",
+      "published_at": "2026-12-13T06:30:11+00:00",
+      "source_url": "https://t.me/safin4/6019",
+      "generated_at": "2026-12-13T08:13:55Z",
+      "summary": "Скрытая ради сохранения отношений обида не исчезает, а прорывается через сарказм, забывчивость и саботаж. За этим часто стоит усталость от подавления своих чувств и границ.",
+      "tags": [
+        "Отношения",
+        "Границы"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6018",
       "published_at": "2026-12-12T09:53:01+00:00",
@@ -386,16 +398,6 @@
       "tags": [
         "Отношения",
         "Ответственность"
-      ]
-    },
-    {
-      "post_id": "5970",
-      "published_at": "2026-11-13T06:50:02+00:00",
-      "source_url": "https://t.me/safin4/5970",
-      "summary": "Постоянный информационный шум и игнорирование базовых потребностей незаметно истощают психику. Забота о себе делает сегодняшний день менее изнурительным.",
-      "tags": [
-        "Тревога",
-        "Осознанность"
       ]
     }
   ]
