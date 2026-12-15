@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6026",
-  "updated_at": "2026-12-14T11:02:21Z",
+  "last_checked_post_id": "6027",
+  "updated_at": "2026-12-15T04:48:11Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6027",
+      "published_at": "2026-12-15T03:48:57+00:00",
+      "source_url": "https://t.me/safin4/6027",
+      "generated_at": "2026-12-15T04:48:11Z",
+      "summary": "В момент расставания психика истощена, и требовать от себя новых смыслов бессмысленно. Устойчивость возвращается через бережную заботу о простых потребностях тела.",
+      "tags": [
+        "Эмоции",
+        "Отношения"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6025",
       "published_at": "2026-12-14T05:13:06+00:00",
