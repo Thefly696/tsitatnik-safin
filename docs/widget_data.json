@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6027",
-  "updated_at": "2026-12-15T04:48:11Z",
+  "last_checked_post_id": "6028",
+  "updated_at": "2026-12-16T08:04:49Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6028",
+      "published_at": "2026-12-16T07:30:13+00:00",
+      "source_url": "https://t.me/safin4/6028",
+      "generated_at": "2026-12-16T08:04:49Z",
+      "summary": "Страх близости скрывает боязнь потерять другого или себя. Выйти из изоляции помогают маленькие шаги уязвимости: честный разговор о чувствах и просьба о помощи.",
+      "tags": [
+        "Отношения",
+        "Тревога"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6027",
       "published_at": "2026-12-15T03:48:57+00:00",
@@ -392,16 +404,6 @@
       "tags": [
         "Отношения",
         "Семья"
-      ]
-    },
-    {
-      "post_id": "5973",
-      "published_at": "2026-11-15T04:52:58+00:00",
-      "source_url": "https://t.me/safin4/5973",
-      "summary": "Желание дать совет чужому горю часто маскирует личное бегство от тревоги. Заметив этот импульс, важно просто остаться рядом, давая человеку присутствие вместо решений.",
-      "tags": [
-        "Отношения",
-        "Эмоции"
       ]
     }
   ]
