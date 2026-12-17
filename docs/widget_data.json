@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6031",
-  "updated_at": "2026-12-17T05:51:20Z",
+  "last_checked_post_id": "6032",
+  "updated_at": "2026-12-17T18:54:17Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6032",
+      "published_at": "2026-12-17T17:55:03+00:00",
+      "source_url": "https://t.me/safin4/6032",
+      "generated_at": "2026-12-17T18:54:17Z",
+      "summary": "Сигарета даёт человеку право на паузу, снимает напряжение и гасит тревогу. Поэтому сила воли при отказе от курения не помогает: сначала нужно найти этим задачам другую замену.",
+      "tags": [
+        "Зависимость",
+        "Осознанность"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6031",
       "published_at": "2026-12-17T05:07:04+00:00",
