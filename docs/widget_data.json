@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6032",
-  "updated_at": "2026-12-17T18:54:17Z",
+  "last_checked_post_id": "6033",
+  "updated_at": "2026-12-18T05:50:55Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6033",
+      "published_at": "2026-12-18T05:41:24+00:00",
+      "source_url": "https://t.me/safin4/6033",
+      "generated_at": "2026-12-18T05:50:55Z",
+      "summary": "Внутренний конфликт между развитием и безопасностью естественен для психики. Преодолевая эти противоречия, человек осознаёт свои ценности и принимает зрелые решения.",
+      "tags": [
+        "Выбор",
+        "Осознанность"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6032",
       "published_at": "2026-12-17T17:55:03+00:00",
