@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6034",
-  "updated_at": "2026-12-18T10:52:00Z",
+  "last_checked_post_id": "6045",
+  "updated_at": "2026-12-18T15:45:46Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6037",
+      "published_at": "2026-12-18T14:54:52+00:00",
+      "source_url": "https://t.me/safin4/6037",
+      "generated_at": "2026-12-18T15:45:46Z",
+      "summary": "Когда мысли заняты постоянным подсчетом денег, жизнь сжимается до выживания. Внутренняя нехватка не исчезнет от роста доходов, пока не появится истинный внутренний покой.",
+      "tags": [
+        "Тревога",
+        "Осознанность"
+      ],
+      "generated_by": "gemini-3.5-flash-lite"
+    },
     {
       "post_id": "6033",
       "published_at": "2026-12-18T05:41:24+00:00",
