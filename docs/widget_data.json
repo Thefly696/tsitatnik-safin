@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6045",
-  "updated_at": "2026-12-18T15:45:46Z",
+  "last_checked_post_id": "6052",
+  "updated_at": "2026-12-19T05:44:48Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6052",
+      "published_at": "2026-12-19T05:26:35+00:00",
+      "source_url": "https://t.me/safin4/6052",
+      "generated_at": "2026-12-19T05:44:48Z",
+      "summary": "Когда деньги становятся способом справляться с внутренней тревогой, любая сумма кажется недостаточной. Отделяя финансы от чувств, легче найти прямую опору для покоя.",
+      "tags": [
+        "Тревога",
+        "Осознанность"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6037",
       "published_at": "2026-12-18T14:54:52+00:00",
@@ -412,16 +424,6 @@
       "tags": [
         "Зависимость",
         "Осознанность"
-      ]
-    },
-    {
-      "post_id": "5977",
-      "published_at": "2026-11-19T05:22:17+00:00",
-      "source_url": "https://t.me/safin4/5977",
-      "summary": "Искренняя эмпатия оставляет человека наполненным и свободным, в то время как скрытые ожидания от помощи приносят лишь боль.",
-      "tags": [
-        "Отношения",
-        "Границы"
       ]
     }
   ]
