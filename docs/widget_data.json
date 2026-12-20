@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6052",
-  "updated_at": "2026-12-19T05:44:48Z",
+  "last_checked_post_id": "6053",
+  "updated_at": "2026-12-20T06:59:13Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6053",
+      "published_at": "2026-12-20T06:29:00+00:00",
+      "source_url": "https://t.me/safin4/6053",
+      "generated_at": "2026-12-20T06:59:13Z",
+      "summary": "Когда после перемен наступает пустота, легко принять её за лень и заглушить тревогу ложными целями. Нотишина в переходный период дает место для пересборки ценностей.",
+      "tags": [
+        "Осознанность",
+        "Тревога"
+      ],
+      "generated_by": "gemini-3.5-flash-lite"
+    },
     {
       "post_id": "6052",
       "published_at": "2026-12-19T05:26:35+00:00",
@@ -414,16 +426,6 @@
       "tags": [
         "Отношения",
         "Семья"
-      ]
-    },
-    {
-      "post_id": "5979",
-      "published_at": "2026-11-20T06:11:50+00:00",
-      "source_url": "https://t.me/safin4/5979",
-      "summary": "Воображаемая близость с кумиром подменяет живые отношения. Замечая это, мы можем вернуть ресурс своим делам и вернуть свободу.",
-      "tags": [
-        "Зависимость",
-        "Осознанность"
       ]
     }
   ]
