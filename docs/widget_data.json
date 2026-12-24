@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6065",
-  "updated_at": "2026-12-23T18:58:50Z",
+  "last_checked_post_id": "6067",
+  "updated_at": "2026-12-24T06:00:27Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6067",
+      "published_at": "2026-12-24T05:07:20+00:00",
+      "source_url": "https://t.me/safin4/6067",
+      "generated_at": "2026-12-24T06:00:27Z",
+      "summary": "Невысказанные ожидания в паре возвращают в детскую позицию, где партнёр должен угадывать желания. Превратив намёк в ясную просьбу, мы даём близкому шанс позаботиться.",
+      "tags": [
+        "Отношения",
+        "Границы"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6064",
       "published_at": "2026-12-23T05:22:32+00:00",
@@ -382,16 +394,6 @@
       "tags": [
         "Границы",
         "Отношения"
-      ]
-    },
-    {
-      "post_id": "5987",
-      "published_at": "2026-11-24T05:00:24+00:00",
-      "source_url": "https://t.me/safin4/5987",
-      "summary": "Настоящее прощение возвращает способность чувствовать, тогда как кажущееся спокойствие от усталости лишь отключает жизненный отклик.",
-      "tags": [
-        "Эмоции",
-        "Осознанность"
       ]
     }
   ]
