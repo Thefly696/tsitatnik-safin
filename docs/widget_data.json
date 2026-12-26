@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6070",
-  "updated_at": "2026-12-25T13:43:40Z",
+  "last_checked_post_id": "6072",
+  "updated_at": "2026-12-26T05:51:01Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6072",
+      "published_at": "2026-12-26T05:16:49+00:00",
+      "source_url": "https://t.me/safin4/6072",
+      "generated_at": "2026-12-26T05:51:01Z",
+      "summary": "Когда мы игнорируем тревожные знаки в начале отношений, то повторяем привычный сценарий. Честное наблюдение за собой создаёт паузу перед выбором и даёт шанс действовать иначе.",
+      "tags": [
+        "Отношения",
+        "Осознанность"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6069",
       "published_at": "2026-12-25T06:06:04+00:00",
@@ -376,16 +388,6 @@
       "tags": [
         "Осознанность",
         "Самооценка"
-      ]
-    },
-    {
-      "post_id": "5992",
-      "published_at": "2026-11-26T05:24:44+00:00",
-      "source_url": "https://t.me/safin4/5992",
-      "summary": "При отказе мы оплакиваем не человека, а вложенную в образ будущего энергию. Признавая эту боль нормальной, мы даем себе время вернуть силы в собственную жизнь.",
-      "tags": [
-        "Отношения",
-        "Эмоции"
       ]
     }
   ]
