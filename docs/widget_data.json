@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6072",
-  "updated_at": "2026-12-26T05:51:01Z",
+  "last_checked_post_id": "6073",
+  "updated_at": "2026-12-27T09:09:48Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6073",
+      "published_at": "2026-12-27T05:33:10+00:00",
+      "source_url": "https://t.me/safin4/6073",
+      "generated_at": "2026-12-27T09:09:48Z",
+      "summary": "На работе люди нередко тратят силы на борьбу за одобрение, пытаясь впечатлить значимых фигур из прошлого. Осознав, чей взгляд вы ищете, легче направить энергию на свои цели и доход.",
+      "tags": [
+        "Осознанность",
+        "Самооценка"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6072",
       "published_at": "2026-12-26T05:16:49+00:00",
@@ -379,16 +391,6 @@
         "Отношения"
       ],
       "generated_by": "gemini-4-hydrogen"
-    },
-    {
-      "post_id": "5993",
-      "published_at": "2026-11-27T06:09:11+00:00",
-      "source_url": "https://t.me/safin4/5993",
-      "summary": "Автономия, осмысленность и самопринятие создают внутреннюю стабильность, позволяя переживать боль от неудач, не теряя связи с собой.",
-      "tags": [
-        "Осознанность",
-        "Самооценка"
-      ]
     }
   ]
 }
