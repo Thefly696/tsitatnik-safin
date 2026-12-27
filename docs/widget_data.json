@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6073",
-  "updated_at": "2026-12-27T09:09:48Z",
+  "last_checked_post_id": "6075",
+  "updated_at": "2026-12-27T16:09:28Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6075",
+      "published_at": "2026-12-27T14:49:27+00:00",
+      "source_url": "https://t.me/safin4/6075",
+      "generated_at": "2026-12-27T16:09:28Z",
+      "summary": "В праздники принято радоваться, поэтому к тоске и одиночеству добавляется неловкость за свои чувства. Поняв, из чего складывается эта тяжесть, легче отнестись к себе бережнее.",
+      "tags": [
+        "Эмоции",
+        "Осознанность"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6073",
       "published_at": "2026-12-27T05:33:10+00:00",
