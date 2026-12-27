@@ -12,6 +12,8 @@ from scripts.update_widget import (
     load_data, parse_channel_html, prune_quotes, validate_model_results,
 )
 
+RECENT_TEST_TIMESTAMP = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
 HTML = """
 <div class="tgme_widget_message" data-post="safin4/123">
   <div class="tgme_widget_message_date"><time datetime="2026-11-24T10:00:00+00:00"></time></div>
@@ -273,7 +275,7 @@ class FeedTests(unittest.TestCase):
     def test_flash_lite_fallback_uses_two_post_backfill_batches(
             self, fetch_mock, gemini_mock, _sleep_mock):
         posts = [{
-            "post_id": str(pid), "published_at": "2026-11-26T08:00:00Z",
+            "post_id": str(pid), "published_at": RECENT_TEST_TIMESTAMP,
             "source_url": f"https://t.me/safin4/{pid}",
             "text": "Содержательная психологическая публикация " * 3,
         } for pid in range(10, 15)]
@@ -312,7 +314,7 @@ class FeedTests(unittest.TestCase):
 
 class JsonSafetyTests(unittest.TestCase):
     def _run_force_case(self, old_quotes, overwrite=False):
-        posts = [{"post_id": str(i + 1), "published_at": "2026-11-26T08:00:00Z",
+        posts = [{"post_id": str(i + 1), "published_at": RECENT_TEST_TIMESTAMP,
                   "source_url": f"https://t.me/safin4/{i + 1}",
                   "text": "Содержательная психологическая публикация длиной более пятидесяти символов. " * 2}
                  for i in range(max(1, len(old_quotes)))]
@@ -343,7 +345,7 @@ class JsonSafetyTests(unittest.TestCase):
             return json.loads(path.read_text(encoding="utf-8")), mock
 
     def test_locked_hydrogen_quote_is_not_regenerated(self):
-        quote = {"post_id": "1", "published_at": "2026-11-26T08:00:00Z",
+        quote = {"post_id": "1", "published_at": RECENT_TEST_TIMESTAMP,
                  "summary": "Закреплённая цитата", "tags": ["Отношения"],
                  "generated_by": "gemini-4-hydrogen"}
         saved, mock = self._run_force_case([quote])
@@ -351,9 +353,9 @@ class JsonSafetyTests(unittest.TestCase):
         self.assertEqual(saved["quotes"][0], quote)
 
     def test_flash_and_missing_generated_by_quotes_are_regenerated(self):
-        weak = {"post_id": "1", "published_at": "2026-11-26T08:00:00Z",
+        weak = {"post_id": "1", "published_at": RECENT_TEST_TIMESTAMP,
                 "summary": "Старая цитата", "tags": ["Отношения"], "generated_by": "gemini-3.5-flash-lite"}
-        legacy = {"post_id": "2", "published_at": "2026-11-26T08:00:00Z",
+        legacy = {"post_id": "2", "published_at": RECENT_TEST_TIMESTAMP,
                   "summary": "Без модели", "tags": ["Эмоции"]}
         saved, mock = self._run_force_case([weak, legacy])
         self.assertEqual(mock.call_count, 1)
@@ -363,7 +365,7 @@ class JsonSafetyTests(unittest.TestCase):
         self.assertNotEqual(by_id["1"]["summary"], weak["summary"])
 
     def test_overwrite_locked_regenerates_locked_quotes(self):
-        quote = {"post_id": "1", "published_at": "2026-11-26T08:00:00Z",
+        quote = {"post_id": "1", "published_at": RECENT_TEST_TIMESTAMP,
                  "summary": "Закреплённая цитата", "tags": ["Отношения"],
                  "generated_by": "gemini-4-hydrogen"}
         saved, mock = self._run_force_case([quote], overwrite=True)
