@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6075",
-  "updated_at": "2026-12-27T16:09:28Z",
+  "last_checked_post_id": "6076",
+  "updated_at": "2026-12-28T08:05:13Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6076",
+      "published_at": "2026-12-28T05:58:02+00:00",
+      "source_url": "https://t.me/safin4/6076",
+      "generated_at": "2026-12-28T08:05:13Z",
+      "summary": "Когда нас бесит чужая радость и легкость, мы злимся не на соседа, а на себя за многолетний отказ от отдыха. Заметив это, можно снять доспехи вечного страдальца и выдохнуть.",
+      "tags": [
+        "Эмоции",
+        "Самооценка"
+      ],
+      "generated_by": "gemini-3.5-flash-lite"
+    },
     {
       "post_id": "6075",
       "published_at": "2026-12-27T14:49:27+00:00",
@@ -389,18 +401,6 @@
       "tags": [
         "Отношения",
         "Самооценка"
-      ],
-      "generated_by": "gemini-4-hydrogen"
-    },
-    {
-      "post_id": "5994",
-      "published_at": "2026-11-28T05:23:02+00:00",
-      "source_url": "https://t.me/safin4/5994",
-      "generated_at": "2026-11-28T06:09:30Z",
-      "summary": "Здоровый нарциссизм даёт опору на собственную ценность без страха ошибок. С ним можно стремиться к лучшему и видеть в других равных людей, а не угрозу или инструмент.",
-      "tags": [
-        "Самооценка",
-        "Отношения"
       ],
       "generated_by": "gemini-4-hydrogen"
     }
