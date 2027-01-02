@@ -1,13 +1,25 @@
 {
   "schema_version": 1,
-  "last_checked_post_id": "6083",
-  "updated_at": "2027-01-01T16:45:53Z",
+  "last_checked_post_id": "6084",
+  "updated_at": "2027-01-02T11:28:18Z",
   "app_update": {
     "latest_version_code": 1,
     "latest_version_name": "1.0.0",
     "download_url": "https://github.com/Thefly696/tsitatnik-safin/releases/latest"
   },
   "quotes": [
+    {
+      "post_id": "6084",
+      "published_at": "2027-01-02T05:27:11+00:00",
+      "source_url": "https://t.me/safin4/6084",
+      "generated_at": "2027-01-02T11:28:18Z",
+      "summary": "Люди с пористыми границами принимают любую критику на веру. Чтобы не зависеть от случайных слов, проверяйте источник и факты, оставляя необоснованные мнения на границе.",
+      "tags": [
+        "Границы",
+        "Самооценка"
+      ],
+      "generated_by": "gemini-4-hydrogen"
+    },
     {
       "post_id": "6078",
       "published_at": "2026-12-30T05:19:37+00:00",
@@ -367,18 +379,6 @@
         "Границы"
       ],
       "generated_by": "gemini-4-hydrogen"
-    },
-    {
-      "post_id": "6002",
-      "published_at": "2026-12-03T04:46:49+00:00",
-      "source_url": "https://t.me/safin4/6002",
-      "generated_at": "2026-12-03T06:31:51Z",
-      "summary": "Когда партнер нападает в аффекте, за его криком скрывается невыносимая боль, но понимание этого не обязывает терпеть унижения. Сначала берегите себя, а затем отношения.",
-      "tags": [
-        "Отношения",
-        "Эмоции"
-      ],
-      "generated_by": "gemini-3.5-flash-lite"
     }
   ]
 }
